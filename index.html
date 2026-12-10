@@ -1,0 +1,116 @@
+<html>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>A Remembered Branch</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand" href="Moses.html">A Remembered Branch</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="moses.html">The Concern</a></li>
+          <li class="nav-item"><a class="nav-link" href="Abraham.html">God's Answers</a></li>
+          <li class="nav-item"><a class="nav-link" href="JosephSmith.html">Christ's Visit</a></li>
+          <li class="nav-item"><a class="nav-link" href="MyIS201.html">The Record</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+ <!-- Main Section -->
+<section id="section1" class="text-white scroll-section" style="
+  background-image: url('image/Jerusalem.jpeg'); 
+  background-size: cover; 
+  background-position: center; 
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative; /* important for absolute arrow positioning */
+">
+  <div class="container">
+    <h1>A Remembered Branch</h1>
+<p>The Book of Mormon and God's Covenant with His People</p>
+  </div>
+
+  <!-- Down arrow -->
+  <a href="#section2" class="down-arrow">&#x25BC;</a> <!-- points to next section -->
+</section>
+
+<!-- Divider -->
+<div class="divider"></div>
+
+<!-- SECTION 2 -->
+<section id="section2" class="scroll-section bg-two right-box" style="position: relative;">
+  <div class="content-box fade-in">
+    <h2>How Could They Know?</h2>
+    <p>
+      For generations, the Nephites lived far from the land of their ancestors. They had left Jerusalem and established a new life in a distant land, separated from much of the Israelite world. This raises an important question that helps us understand the Book of Mormon: How could a people who had left their homeland know that they still belonged to the house of Israel and that God remembered His covenants with them? (1 Nephi 15:18; 2 Nephi 10:20–22)
+    </p>
+  </div>
+
+  <!-- Down arrow -->
+  <a href="#section3" class="down-arrow">&#x25BC;</a>
+</section>
+
+<!-- Divider -->
+<div class="divider"></div>
+
+<!-- SECTION 3 -->
+<section id="section3" class="scroll-section bg-three left-box" style="position: relative;">
+  <div class="content-box fade-in">
+    <h2>A Place for Them</h2>
+    <p>
+      Throughout the Book of Mormon, prophets taught that God had not forgotten His people. Their teachings pointed toward Jesus Christ, whose redemption would bring people back to God and fulfill the promises made to the house of Israel. The visit of the resurrected Christ to the Americas stands at the center of this message. It shows that the Nephites were remembered, that Christ knew them, and that they had a place in His covenant plan. (3 Nephi 11:10–11; 3 Nephi 15:21)
+    </p>
+  </div>
+
+  <!-- Bottom transparent boxes -->
+  <div class="bottom-boxes">
+    <a href="#top" class="bottom-box">Back to the Top</a>
+    <a href="moses.html" class="bottom-box">Let's Begin</a>
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const boxes = document.querySelectorAll('.fade-in');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');  // fade in
+      } else {
+        entry.target.classList.remove('show'); // fade out
+      }
+    });
+  }, { threshold: 0.2 }); // 20% of box visible triggers fade-in
+
+  boxes.forEach(box => observer.observe(box));
+});
+</script>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <div class="container">
+      <p class="mb-0">&copy; 2025 Benjamin Hipolito. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+</html>

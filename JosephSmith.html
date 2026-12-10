@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jesus Christ Visits the Americas – Book of Mormon</title>
+  <link rel="stylesheet" href="css/smith-style.css">
+</head>
+
+<script>
+  const fadeItems = document.querySelectorAll('.fade-section');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      } else {
+        entry.target.classList.remove('show');
+      }
+    });
+  }, { threshold: 0.35 });
+
+  fadeItems.forEach(item => observer.observe(item));
+</script>
+
+<body>
+
+<nav class="main-nav">
+  <div class="nav-left">
+    <a href="index.html" class="brand">A Remembered Branch</a>
+  </div>
+  <div class="nav-right">
+    <a href="moses.html">The Concern</a>
+    <a href="Abraham.html">God's Answers</a>
+    <a href="MyIS201.html">The Record</a>
+  </div>
+</nav>
+
+
+  <!-- Page content -->
+  <div class="page-content">
+
+    <!-- prophet Section -->
+    <section class="hero">
+      <h1>The Savior Comes to His People</h1>
+      <p>The resurrected Jesus Christ visits the Americas and fulfills generations of hope.</p>
+    </section>
+
+    <!-- Section 1 -->
+<section class="image-section" id="vision">
+  <div class="text fade-section">
+    <h2>A Moment of Darkness and Hope</h2>
+    <p>
+      Before the Savior appeared, the people experienced great destruction and darkness. They heard the voice of Christ inviting them to repent and return to Him. After the darkness passed, the people gathered at the temple in Bountiful, where they witnessed something they had never experienced before. The long-awaited promise of the Savior was about to become a reality among them. (3 Nephi 8:19–23; 3 Nephi 11:1–3)
+    </p>
+  </div>
+  <img class="fade-section" src="image/Storm Over the Burning Temple.png" alt="Moses with God">
+</section>
+
+    <!-- Section 2 -->
+ <section class="image-section reverse">
+  <div class="text fade-section">
+    <h2>Christ Appears</h2>
+    <p>
+      Jesus Christ descended from heaven and stood among the people. He introduced Himself as the Savior who had suffered and died for the sins of the world. He invited each person to come forward, feel the wounds in His hands and feet, and know for themselves that He was the resurrected Christ. This moment gave the Nephites a personal witness that the Savior knew them and had come to minister among them. (3 Nephi 11:8–15)
+    </p>
+  </div>
+  <img class="fade-section" src="image/Divine Descent Over the Ancient Temple.png" alt="Creation of the Earth">
+</section>
+
+    <!-- Section 3 -->
+<section class="image-section">
+  <div class="text fade-section">
+    <h2>A Personal Ministry</h2>
+    <p>
+      Christ did more than appear to the people. He taught them His gospel, healed the sick, blessed their children, and ministered to individuals with compassion. He established His Church among them and taught them how to live as His disciples. His visit demonstrated that His love and saving power extended to people far beyond Jerusalem. The Nephites were not forgotten or excluded from His ministry. (3 Nephi 17:6–9, 21–24; 3 Nephi 18:1–5)
+    </p>
+  </div>
+  <img class="fade-section" src="image/Jesus Embracing a Beloved Child.png" alt="Adam and Eve">
+</section>
+
+    <!-- Section 4 -->
+<section class="image-section reverse">
+  <div class="text fade-section">
+    <h2>Christ's Visits the Americas</h2>
+  </div>
+  <div class="fade-section video-wrapper">
+    <iframe 
+      src="https://www.youtube.com/embed/6n5vT0eHlI8?si=eGkJgaIAUtCYCxVK" 
+      title="YouTube video"
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+  <!-- Bottom navigation boxes -->
+<div class="bottom-boxes">
+  <a href="MyIS201.html" class="bottom-box">Continue to The Record</a>
+</div>
+
+  </div> <!-- END page-content -->
+
+    <!-- Scroll fade-in script -->
+  <script>
+    const fadeSections = document.querySelectorAll('.fade-section');
+
+    const fadeObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show'); // Fade in
+        } else {
+          entry.target.classList.remove('show'); // Fade out when leaving
+        }
+      });
+    }, { threshold: 0.3 });
+
+    fadeSections.forEach(section => fadeObserver.observe(section));
+  </script>
+
+</body>
+</html>
+ 

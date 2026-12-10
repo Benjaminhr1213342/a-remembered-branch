@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Nephite Concern – Book of Mormon</title>
+  <link rel="stylesheet" href="css/scratch-style.css">
+</head>
+
+<script>
+  const fadeItems = document.querySelectorAll('.fade-section');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      } else {
+        entry.target.classList.remove('show');
+      }
+    });
+  }, { threshold: 0.35 });
+
+  fadeItems.forEach(item => observer.observe(item));
+</script>
+
+<body>
+
+<nav class="main-nav">
+  <div class="nav-left">
+    <a href="index.html" class="brand">A Remembered Branch</a>
+  </div>
+  <div class="nav-right">
+    <a href="Abraham.html">God's Answers</a>
+    <a href="JosephSmith.html">Christ's Visit</a>
+    <a href="MyIS201.html">The Record</a>
+  </div>
+</nav>
+
+
+  <!-- Page content -->
+  <div class="page-content">
+
+    <!-- prophet Section -->
+    <section class="hero">
+      <h1>A People Far from Home</h1>
+      <p>Understanding the Nephite concern and their connection to the house of Israel</p>
+    </section>
+
+    <!-- Section 1 -->
+<section class="image-section" id="vision">
+  <div class="text fade-section">
+    <h2>The Israelite Story</h2>
+    <p>
+      The history of ancient Israel was shaped by promises, 
+      covenants, and journeys. God called Abraham and 
+      promised that his descendants would become a great 
+      people and receive a promised land. Later, the 
+      Israelites were delivered from Egypt and led toward 
+      that land. Their identity was deeply connected to 
+      their ancestors, their covenant with God, and the land 
+      He had promised them. These experiences shaped how they 
+      understood who they were and where they belonged. 
+      (Genesis 12:1–3; Exodus 6:7–8)
+    </p>
+  </div>
+  <img class="fade-section" src="image/israel.jfif" alt="Moses with God">
+</section>
+
+    <!-- Section 2 -->
+ <section class="image-section reverse">
+  <div class="text fade-section">
+    <h2>Leaving Jerusalem</h2>
+    <p>
+      When Lehi and his family left Jerusalem, they began a journey that would separate their descendants from the land and people they had known. They crossed the wilderness and eventually settled in a new land. Although they carried their scriptures, traditions, and knowledge of their ancestors, their descendants would grow up far from the rest of Israel. Their physical separation created an important question about their identity and their place in God's promises. (1 Nephi 2:1–4; 1 Nephi 18:23)
+    </p>
+  </div>
+  <img class="fade-section" src="image/separating.jfif" alt="Creation of the Earth">
+</section>
+
+    <!-- Section 3 -->
+<section class="image-section">
+  <div class="text fade-section">
+    <h2>The Nephite Concern</h2>
+    <p>
+      One way to understand an important theme throughout the Book of Mormon is through what we can call the Nephite concern. The Nephites were descendants of Israel, but they lived in a distant land and were separated from the larger Israelite community. This raises the question of whether they were still part of God's covenant people and whether the promises made to their ancestors still applied to them. This concern was present from the beginning of the record and remained relevant throughout Nephite history. (1 Nephi 15:18; 2 Nephi 3:5)
+    </p>
+  </div>
+  <img class="fade-section" src="image/ancient.jpg" alt="Adam and Eve">
+</section>
+
+    <!-- Section 4 -->
+<section class="image-section reverse">
+  <div class="text fade-section">
+    <h2>A Question Addressed by Prophets</h2>
+    <p>
+      From Lehi onward, prophets taught their people about God's promises to the house of Israel. They explained that being separated from Jerusalem did not mean being separated from God or forgotten by Him. The Lord could lead His people to other lands while still remembering His covenants. These teachings helped the Nephites understand that their identity was connected to God's promises rather than only to their physical location. (2 Nephi 10:20–22; 2 Nephi 29:12–14)
+    </p>
+  </div>
+  <img class="fade-section" src="image/jacob.jpeg" alt="Zion">
+</section>
+
+<!-- Bottom navigation boxes -->
+<div class="bottom-boxes">
+  <a href="Abraham.html" class="bottom-box">Continue to God's Answers</a>
+</div>
+
+</div> <!-- END page-content -->
+
+    <!-- Scroll fade-in script -->
+  <script>
+    const fadeSections = document.querySelectorAll('.fade-section');
+
+    const fadeObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show'); // Fade in
+        } else {
+          entry.target.classList.remove('show'); // Fade out when leaving
+        }
+      });
+    }, { threshold: 0.3 });
+
+    fadeSections.forEach(section => fadeObserver.observe(section));
+  </script>
+
+</body>
+</html>

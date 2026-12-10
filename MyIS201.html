@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mormon, Moroni, and the Record – Book of Mormon</title>
+  <link rel="stylesheet" href="css/benja-style.css">
+</head>
+
+<script>
+  const fadeItems = document.querySelectorAll('.fade-section');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      } else {
+        entry.target.classList.remove('show');
+      }
+    });
+  }, { threshold: 0.35 });
+
+  fadeItems.forEach(item => observer.observe(item));
+</script>
+
+<body>
+
+<nav class="main-nav">
+  <div class="nav-left">
+    <a href="index.html" class="brand">A Remembered Branch</a>
+  </div>
+  <div class="nav-right">
+    <a href="moses.html">The Concern</a>
+    <a href="Abraham.html">God's Answers</a>
+    <a href="JosephSmith.html">Christ's Visit</a>
+  </div>
+</nav>
+
+
+  <!-- Page content -->
+  <div class="page-content">
+
+    <!-- prophet Section -->
+    <section class="hero">
+      <h1>A Record for Future Generations</h1>
+      <p>Mormon preserved the history and teachings of his people so their descendants could remember God's promises and come unto Christ.</p>
+    </section>
+
+    <!-- Section 1 -->
+<section class="image-section" id="vision">
+  <div class="text fade-section">
+    <h2>Mormon's responsibility</h2>
+    <p>
+      Near the end of Nephite civilization, Mormon took responsibility for preserving the record of his people. He knew that their history, struggles, and spiritual experiences could serve a purpose beyond his own generation. By compiling the records of earlier prophets and preserving their teachings, Mormon helped ensure that future readers could learn about God's dealings with the house of Israel and the importance of following Jesus Christ. (Words of Mormon 1:3–7; Mormon 5:12–15)
+    </p>
+  </div>
+  <img class="fade-section" src="image/mormonwarrior.png" alt="Moses with God">
+</section>
+
+    <!-- Section 2 -->
+ <section class="image-section reverse">
+  <div class="text fade-section">
+    <h2>Who was the Record for?</h2>
+    <p>
+      Mormon's record was intended to reach people who would live long after the Nephite civilization had disappeared. Its message was especially important for the remnant of his people and the future descendants of the Lamanites. Mormon wanted them to know who they were, understand their connection to the house of Israel, and recognize the promises God had made to their ancestors. The record would become a witness that the Lord had not forgotten them. (Mormon 5:12–15; Mormon 7:1–2)
+    </p>
+  </div>
+  <img class="fade-section" src="image/restoration.jpg" alt="Creation of the Earth">
+</section>
+
+    <!-- Section 3 -->
+<section class="image-section">
+  <div class="text fade-section">
+    <h2>Five Messages for Future Generations</h2>
+    <p>
+      Through the record he preserved, Mormon communicated five important messages: you are of the house of Israel; you need to repent for salvation; you need to overcome conflict; you need to learn of your ancestors; and you need to know Christ and be part of His Church. These messages bring together the history, teachings, and spiritual purpose of the Book of Mormon. They help future generations understand their identity, their responsibilities, and their relationship with God. (Title Page of the Book of Mormon; Mormon 7:5–10)
+    </p>
+  </div>
+  <img class="fade-section" src="image/goldenplates.jpg" alt="Adam and Eve">
+</section>
+
+    <!-- Section 4 -->
+<section class="image-section reverse">
+  <div class="text fade-section">
+    <h2>Moroni's Final Message</h2>
+    <p>
+      After Mormon's death, Moroni continued preserving the record. Knowing that he would eventually be alone, he added his own testimony and invited future readers to come unto Christ. He buried the plates so that the record could be brought forth at a future time. His final message connects the experiences of his people with the lives of future generations, reminding readers that the same Savior who visited the Nephites is the Savior who invites all people to receive His gospel. (Moroni 10:3–5, 30–32)
+  </div>
+  <img class="fade-section" src="image/moroni.webp" alt="Zion">
+</section>
+
+  </div> <!-- END page-content -->
+
+    <!-- Scroll fade-in script -->
+  <script>
+    const fadeSections = document.querySelectorAll('.fade-section');
+
+    const fadeObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show'); // Fade in
+        } else {
+          entry.target.classList.remove('show'); // Fade out when leaving
+        }
+      });
+    }, { threshold: 0.3 });
+
+    fadeSections.forEach(section => fadeObserver.observe(section));
+  </script>
+
+</body>
+</html>
+ 

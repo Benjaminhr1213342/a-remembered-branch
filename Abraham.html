@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>God's Answers Through the Prophets – Book of Mormon</title>
+  <link rel="stylesheet" href="css/abraham-style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="main-nav">
+  <div class="nav-left">
+    <a href="index.html" class="brand">A Remembered Branch</a>
+  </div>
+  <div class="nav-right">
+    <a href="moses.html">The Concern</a>
+    <a href="JosephSmith.html">Christ's Visit</a>
+    <a href="MyIS201.html">The Record</a>
+  </div>
+</nav>
+
+<!-- ========================= -->
+<!-- BACKGROUND SECTION 1 -->
+<!-- ========================= -->
+<section class="bg-section bg-one">
+  <section class="hero">
+    <h1>The Way Back to God</h1>
+    <p>Through visions, covenants, and the promise of redemption, the prophets taught that God had not forgotten His people.</p>
+  </section>
+</section>
+
+<!-- DIVIDER -->
+<div class="bg-divider"></div>
+
+<!-- ========================= -->
+<!-- BACKGROUND SECTION 2 -->
+<!-- ========================= -->
+<section class="bg-section bg-two">
+
+  <!-- Section 1 -->
+  <section class="image-section" id="vision">
+    <div class="text fade-section">
+      <h2>The Tree of Life</h2>
+      <p>
+        Lehi's vision of the Tree of Life provides a powerful way to understand the journey of God's people. Lehi leaves his home, travels through a wilderness, and eventually reaches the tree, which represents the love of God. The vision suggests that the answer to separation is not simply returning to the place a person once knew. There is a greater destination available through following God's word and coming to Him. The tree points us toward the love and salvation found in Jesus Christ. (1 Nephi 8:19–21; 1 Nephi 11:21–25)
+      </p>
+    </div>
+    <img class="fade-section" src="image/treeoflife.jfif" alt="Kolob">
+  </section>
+
+  <!-- Section 2 -->
+  <section class="image-section reverse">
+    <div class="text fade-section">
+      <h2>God's Covenants Remain</h2>
+      <p>
+        The prophets repeatedly reminded the Nephites that God remembers His covenants. Their separation from Jerusalem did not cancel the promises made to Abraham, Isaac, and Jacob. The Lord promised that the descendants of Israel would be gathered and that His words would reach different branches of His people. This meant that the Nephites still had an important place in God's plan, even while living far from their ancestors' homeland. (1 Nephi 15:18; 2 Nephi 29:12–14)
+      </p>
+    </div>
+    <img class="fade-section" src="image/commandments.jfif" alt="Nobles">
+  </section>
+
+  <!-- Section 3 -->
+  <section class="image-section">
+    <div class="text fade-section">
+      <h2>Redemption Through Jesus Christ</h2>
+      <p>
+        The promise of redemption is another important answer. Through Jesus Christ, people can overcome the separation caused by sin and return to the presence of God. The prophets taught that Christ would come to redeem His people, offering salvation to all who repent and believe in Him. Their teachings show that the most important connection to God would come through the Savior, whose Atonement makes reconciliation possible. (2 Nephi 2:6–9; Mosiah 3:17)
+    </div>
+    <img class="fade-section" src="image/redemption.webp" alt="Adam and Eve">
+  </section>
+
+  <!-- Section 4 -->
+  <section class="image-section reverse">
+    <div class="text fade-section">
+      <h2>A Gathering Greater than Geography</h2>
+      <p>
+        The prophets also taught that God's work would extend beyond one land or one group of people. The gathering of Israel would include the descendants of different branches of the covenant family. The Nephites were part of this larger story, and their record would eventually help their descendants recognize their identity and return to the knowledge of Jesus Christ. God's promises were never limited by distance or geography. (3 Nephi 16:4–5; 3 Nephi 20:10–13)
+      </p>
+    </div>
+    <img class="fade-section" src="image/gathering.jfif" alt="Zion">
+  </section>
+
+  <!-- Bottom navigation boxes -->
+<div class="bottom-boxes">
+  <a href="JosephSmith.html" class="bottom-box">Continue to Christ's Visit</a>
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- SCROLL FADE SCRIPT -->
+<!-- ========================= -->
+<script>
+  const fadeSections = document.querySelectorAll('.fade-section');
+
+  const fadeObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      } else {
+        entry.target.classList.remove('show');
+      }
+    });
+  }, { threshold: 0.35 });
+
+  fadeSections.forEach(section => fadeObserver.observe(section));
+</script>
+
+</body>
+</html>
